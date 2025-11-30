@@ -1,0 +1,79 @@
+# Binaries
+decenstradd
+chaind
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+/build/
+out/
+dist/
+bin/
+cmd/*/build/
+cmd/*/dist/
+
+# Ignite build files
+.local/
+.cache/
+.env
+.idea/
+*.pid
+
+# Go modules
+pkg/
+vendor/
+
+# Generated protobuf + gRPC files
+**/*.pb.go
+**/*.pb.gw.go
+**/*_pb.js
+**/*_pb.d.ts
+**/*.swagger.json
+**/openapi.yml
+
+# Ignite proto generation output
+proto-gen/
+
+# Node/Yarn (for front-end CLI, if exists)
+node_modules/
+npm-debug.log
+yarn-error.log
+*.tsbuildinfo
+
+# Logs
+*.log
+*.out
+*.log.*
+debug/
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+
+# Coverage
+coverage.*
+*.cov
+
+# Test outputs
+testdata/
+*.test
+
+# Docker / container build
+docker-compose.override.yml
+docker-data/
+
+# IDE-specific
+.vscode/
+.vscode-test/
+.idea/
+*.iml
+
+# System files
+Thumbs.db
+Desktop.ini
